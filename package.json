@@ -1,0 +1,1 @@
+{"name":"tasker-timer","private":true,"type":"module","scripts":{"deploy":"wrangler deploy"},"devDependencies":{"wrangler":"^4.0.0"},"cloudflare":{"bindings":{"GAME_KEY":{"description":"Your Tasker game key, the one that starts with github_pat_"}}}}

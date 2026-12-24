@@ -1,0 +1,7 @@
+{
+  "name": "tasker-timer",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "DATA_REPO": "thantravahi-vishal/tasker-data" }
+}
